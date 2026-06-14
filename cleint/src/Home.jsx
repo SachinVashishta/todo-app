@@ -21,6 +21,7 @@ const [isEditing,setIsEditing] = useState(null)
             fetchTodo()
         }
     },[])
+    
 useEffect(()=>{
     fetchTodo(search)
 },[search])
